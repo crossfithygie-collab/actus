@@ -8,6 +8,11 @@
    toute NOUVELLE rubrique doit être validée par Jeremy avant.
    "epingle": true = affiché en tête de liste, avant les
    articles triés par date (du plus récent au plus ancien).
+   18/11/2026 : le blog est publié sur https://www.crossfit-hygie.fr/blog/
+   dans la DA du site (généré par ~/hygie-site/blog.py sur le Pi, qui lit
+   ce dépôt). actus.crossfit-hygie.fr renvoie en 301 vers /blog/<slug>/.
+   "image" (facultatif) = visuel de la carte ; sinon la 1re image de
+   l'article, sinon une photo de la box (N&B + rouge).
    ============================================================ */
 
 const ARTICLES = [
