@@ -17,6 +17,14 @@
 
 const ARTICLES = [
   {
+    "id": "challenge-decembre-100-back-squats",
+    "titre": "Le défi de décembre : 100 back squats",
+    "rubrique": "Challenges",
+    "date": "2026-11-30",
+    "resume": "100 back squats pour le temps, en :20 de travail / :10 de repos, cap 8 minutes. Test mardi 1er décembre dans le cours. Le format, les charges, et pourquoi il faut partir plus léger qu'on ne croit.",
+    "url": "articles/challenge-decembre-100-back-squats.html"
+  },
+  {
     "id": "chad-wilkinson-1000-step-ups",
     "titre": "Chad : qui était l’homme derrière les 1 000 step-ups",
     "rubrique": "Communauté",
