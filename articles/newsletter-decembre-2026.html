@@ -26,7 +26,13 @@
     section.nl-bloc .nl-corps > ul:last-child, section.nl-bloc .nl-corps > p:last-child { margin-bottom: 0; }
     section.nl-bloc img { margin: 0 0 16px; }
     section.nl-bloc a { font-weight: 600; }
-    @media (max-width: 520px) { section.nl-bloc { padding: 20px 18px; border-radius: 10px; } }
+    /* sous 760 px le blog passe tout en sombre (blog.css) : des cartes blanches y seraient
+       illisibles. Même carte, version nuit. */
+    @media (max-width: 760px) {
+      section.nl-bloc { background: #17171A; border: 1px solid #2F2F35; box-shadow: none;
+        padding: 22px 20px; border-radius: 12px; }
+      section.nl-bloc .nl-kick { color: #E5484D; }
+    }
   </style>
 </head>
 <body>
