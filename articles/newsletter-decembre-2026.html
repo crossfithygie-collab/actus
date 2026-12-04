@@ -12,6 +12,20 @@
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/style.css?v=19">
   <script src="../assets/alerte.js?v=2" defer></script>
+  <style>
+    /* 04/12/2026, Jérémy : « mets les sections dans des cadres pour faire plus esthétique ».
+       Une carte par rubrique de la newsletter, dans la DA du blog. */
+    .nl-bloc { background: var(--fond); border: 1px solid var(--bord); border-radius: 12px;
+      padding: 26px 28px; margin: 0 0 20px; }
+    .nl-bloc .nl-kick { margin: 0 0 6px; font-family: var(--corps); font-weight: 700; font-size: 12px;
+      line-height: 1.2; letter-spacing: .14em; text-transform: uppercase; color: var(--rouge); }
+    .nl-bloc h2 { margin: 0 0 14px; }
+    .nl-bloc .nl-corps { color: var(--texte-2); line-height: 1.65; }
+    .nl-bloc .nl-corps > ul:last-child, .nl-bloc .nl-corps > p:last-child { margin-bottom: 0; }
+    .nl-bloc img { margin: 0 0 16px; }
+    .nl-bloc a { font-weight: 600; }
+    @media (max-width: 520px) { .nl-bloc { padding: 20px 18px; border-radius: 10px; } }
+  </style>
 </head>
 <body>
 
@@ -36,27 +50,41 @@
     <div class="contenu">
       <p>Tout ce qu'il faut savoir ce mois-ci à la box. Cette page reprend la newsletter
       envoyée par mail : si tu ne la reçois pas, dis-le-nous et on vérifie ton adresse.</p>
-      <p class="article-date">Samedi 29 novembre</p>
-      <h2>Merci pour <em>In The Box</em></h2>
-      Vous étiez nombreux sur le floor pour la première édition de <strong>Hygie In The Box</strong>, et l’ambiance était exactement celle qu’on espérait : <strong>ça pousse, ça encourage, ça rigole</strong>. Merci aux équipes, aux juges et à tous ceux qui sont venus soutenir.<br><br><strong>Les photos sont en ligne.</strong> Retrouve les tiennes, télécharge-les, partage-les.<br><br><a href='https://www.crossfit-hygie.fr/in-the-box'>Voir les photos ›</a>
-      <p class="article-date">Le skill du cycle</p>
-      <h2>Le bar <em>muscle-up</em></h2>
-      On le travaille <strong>jusqu’à fin janvier</strong>. Chacun avance sur son étape : <strong>traction stricte</strong>, <strong>kipping</strong>, <strong>transition</strong>, <strong>dip</strong>.<br><br>Tu n’en as jamais passé un ? Tu commences là où tu en es, les progressions sont faites pour ça.
-      <p class="article-date">Le défi du mois</p>
-      <h2>100 <em>back squats</em></h2>
-      <img src="https://www.crossfit-hygie.fr/blog/assets/img/challenge-decembre-back-squats.jpg" alt="Le défi de décembre : 100 back squats">Chaque mois, la prog Mayhem lance un défi à toute la communauté. En décembre, ce sont les jambes : <strong>100 back squats pour le temps</strong>, en <strong>:20 de travail / :10 de repos</strong>, time cap 8 minutes.<br><br>Le test est passé le 1er décembre. <strong>On remet ça en fin de mois</strong> pour mesurer la progression, alors note bien ton temps.<br><br><a href='https://www.crossfit-hygie.fr/blog/challenge-decembre-100-back-squats/'>Le format en détail ›</a>
-      <p class="article-date">Le Renfo · jusqu’à fin janvier</p>
-      <h2>Nouveau cycle de <em>force</em></h2>
-      Au <strong>cours de Renfo</strong>, nouveau cycle et deux mouvements phares :<ul><li><strong>Bas du corps : le hip thrust.</strong> Le haut du dos en appui sur un banc, tu pousses les hanches vers le haut : il cible surtout les fessiers, le moteur de tes squats, de tes sauts et de ta course.</li><li><strong>Haut du corps : le chinese row.</strong> Un tirage pour le haut du dos et l’arrière des épaules, ceux qui tiennent ta posture sous la barre.</li></ul><br>Comme toujours : <strong>note tes charges, bats-les.</strong>
-      <p class="article-date">Vendredi 18 décembre · au soir</p>
-      <h2>La soirée de <em>Noël</em></h2>
-      On termine l’année <strong>tous ensemble</strong>, et en trois temps.<ul><li><strong>Le WOD de Noël</strong> pour commencer, <strong>à partir de 19 h</strong>.</li><li><strong>L’auberge espagnole</strong> juste après : chacun amène quelque chose à partager, salé ou sucré, et on met tout au milieu.</li><li><strong>La cérémonie des Awards</strong> pour finir : on remet les prix de l’année.</li></ul><br><strong>À la box, vendredi 18 décembre.</strong> <strong>Inscris-toi sur Resawod</strong> comme pour un cours.
-      <p class="article-date">Du 1er au 24 décembre</p>
-      <h2>Le quiz de <em>l’Avent</em></h2>
-      <strong>Une question par jour</strong> du 1er au 24 décembre, <strong>20 secondes</strong> pour répondre. Les trois premiers du classement gagnent :<ul><li><strong>1er</strong> : une paire de chaussures de CrossFit (130 €)</li><li><strong>2e</strong> : une paire de maniques (60 €)</li><li><strong>3e</strong> : une corde à sauter (50 €)</li></ul><br>Ou une carte cadeau Illicado du même montant, au choix. <strong>Et à la fin, tous les inscrits recevront un cadeau personnalisé.</strong> Surprise…<br><br><a href="https://avent.crossfit-hygie.fr">Je joue au Quiz de l’Avent</a>
-      <p class="article-date">Les deux dernières semaines</p>
-      <h2>Les horaires des <em>fêtes</em></h2>
-      Les deux semaines se ressemblent : on tourne <strong>du lundi au jeudi midi</strong>, puis la box ferme jusqu’au lundi suivant.<ul><li><strong>Semaine de Noël, du lundi 21 au jeudi 24</strong> : ouvert jusqu’à <strong>12 h 30</strong> le jeudi, puis fermé du vendredi 25 au dimanche 27.</li><li><strong>Semaine du Nouvel An, du lundi 28 au jeudi 31</strong> : ouvert jusqu’à <strong>12 h 30</strong> le jeudi, puis fermé du vendredi 1er au dimanche 3 janvier.</li><li><strong>Les jeudis 24 et 31</strong> : deux <strong>WOD en équipe</strong>, à <strong>10 h</strong> et <strong>11 h 15</strong>. De quoi finir l’année ensemble avant de passer à table.</li><li><strong>Pas de double cours</strong> sur ces deux semaines : un seul créneau à chaque horaire.</li></ul><br>Pense à vérifier tes réservations dans l’app avant de venir.
+      <section class="nl-bloc">
+        <p class="nl-kick">Samedi 29 novembre</p>
+        <h2>Merci pour <em>In The Box</em></h2>
+        <div class="nl-corps">Vous étiez nombreux sur le floor pour la première édition de <strong>Hygie In The Box</strong>, et l’ambiance était exactement celle qu’on espérait : <strong>ça pousse, ça encourage, ça rigole</strong>. Merci aux équipes, aux juges et à tous ceux qui sont venus soutenir.<br><br><strong>Les photos sont en ligne.</strong> Retrouve les tiennes, télécharge-les, partage-les.<br><br><a href='https://www.crossfit-hygie.fr/in-the-box'>Voir les photos ›</a></div>
+      </section>
+      <section class="nl-bloc">
+        <p class="nl-kick">Le skill du cycle</p>
+        <h2>Le bar <em>muscle-up</em></h2>
+        <div class="nl-corps">On le travaille <strong>jusqu’à fin janvier</strong>. Chacun avance sur son étape : <strong>traction stricte</strong>, <strong>kipping</strong>, <strong>transition</strong>, <strong>dip</strong>.<br><br>Tu n’en as jamais passé un ? Tu commences là où tu en es, les progressions sont faites pour ça.</div>
+      </section>
+      <section class="nl-bloc">
+        <p class="nl-kick">Le défi du mois</p>
+        <h2>100 <em>back squats</em></h2>
+        <div class="nl-corps"><img src="https://www.crossfit-hygie.fr/blog/assets/img/challenge-decembre-back-squats.jpg" alt="Le défi de décembre : 100 back squats">Chaque mois, la prog Mayhem lance un défi à toute la communauté. En décembre, ce sont les jambes : <strong>100 back squats pour le temps</strong>, en <strong>:20 de travail / :10 de repos</strong>, time cap 8 minutes.<br><br>Le test est passé le 1er décembre. <strong>On remet ça en fin de mois</strong> pour mesurer la progression, alors note bien ton temps.<br><br><a href='https://www.crossfit-hygie.fr/blog/challenge-decembre-100-back-squats/'>Le format en détail ›</a></div>
+      </section>
+      <section class="nl-bloc">
+        <p class="nl-kick">Le Renfo · jusqu’à fin janvier</p>
+        <h2>Nouveau cycle de <em>force</em></h2>
+        <div class="nl-corps">Au <strong>cours de Renfo</strong>, nouveau cycle et deux mouvements phares :<ul><li><strong>Bas du corps : le hip thrust.</strong> Le haut du dos en appui sur un banc, tu pousses les hanches vers le haut : il cible surtout les fessiers, le moteur de tes squats, de tes sauts et de ta course.</li><li><strong>Haut du corps : le chinese row.</strong> Un tirage pour le haut du dos et l’arrière des épaules, ceux qui tiennent ta posture sous la barre.</li></ul><br>Comme toujours : <strong>note tes charges, bats-les.</strong></div>
+      </section>
+      <section class="nl-bloc">
+        <p class="nl-kick">Vendredi 18 décembre · au soir</p>
+        <h2>La soirée de <em>Noël</em></h2>
+        <div class="nl-corps">On termine l’année <strong>tous ensemble</strong>, et en trois temps.<ul><li><strong>Le WOD de Noël</strong> pour commencer, <strong>à partir de 19 h</strong>.</li><li><strong>L’auberge espagnole</strong> juste après : chacun amène quelque chose à partager, salé ou sucré, et on met tout au milieu.</li><li><strong>La cérémonie des Awards</strong> pour finir : on remet les prix de l’année.</li></ul><br><strong>À la box, vendredi 18 décembre.</strong> <strong>Inscris-toi sur Resawod</strong> comme pour un cours.</div>
+      </section>
+      <section class="nl-bloc">
+        <p class="nl-kick">Du 1er au 24 décembre</p>
+        <h2>Le quiz de <em>l’Avent</em></h2>
+        <div class="nl-corps"><strong>Une question par jour</strong> du 1er au 24 décembre, <strong>20 secondes</strong> pour répondre. Les trois premiers du classement gagnent :<ul><li><strong>1er</strong> : une paire de chaussures de CrossFit (130 €)</li><li><strong>2e</strong> : une paire de maniques (60 €)</li><li><strong>3e</strong> : une corde à sauter (50 €)</li></ul><br>Ou une carte cadeau Illicado du même montant, au choix. <strong>Et à la fin, tous les inscrits recevront un cadeau personnalisé.</strong> Surprise…<br><br><a href="https://avent.crossfit-hygie.fr">Je joue au Quiz de l’Avent</a></div>
+      </section>
+      <section class="nl-bloc">
+        <p class="nl-kick">Les deux dernières semaines</p>
+        <h2>Les horaires des <em>fêtes</em></h2>
+        <div class="nl-corps">Les deux semaines se ressemblent : on tourne <strong>du lundi au jeudi midi</strong>, puis la box ferme jusqu’au lundi suivant.<ul><li><strong>Semaine de Noël, du lundi 21 au jeudi 24</strong> : ouvert jusqu’à <strong>12 h 30</strong> le jeudi, puis fermé du vendredi 25 au dimanche 27.</li><li><strong>Semaine du Nouvel An, du lundi 28 au jeudi 31</strong> : ouvert jusqu’à <strong>12 h 30</strong> le jeudi, puis fermé du vendredi 1er au dimanche 3 janvier.</li><li><strong>Les jeudis 24 et 31</strong> : deux <strong>WOD en équipe</strong>, à <strong>10 h</strong> et <strong>11 h 15</strong>. De quoi finir l’année ensemble avant de passer à table.</li><li><strong>Pas de double cours</strong> sur ces deux semaines : un seul créneau à chaque horaire.</li></ul><br>Pense à vérifier tes réservations dans l’app avant de venir.</div>
+      </section>
     </div>
   </article>
 
