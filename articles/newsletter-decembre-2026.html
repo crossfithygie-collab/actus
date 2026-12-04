@@ -21,8 +21,12 @@
       padding: 26px 28px; margin: 0 0 20px; box-shadow: 0 20px 44px -34px rgba(14,14,15,.55); }
     section.nl-bloc .nl-kick { margin: 0 0 6px; font-weight: 700; font-size: 12px;
       line-height: 1.2; letter-spacing: .14em; text-transform: uppercase; color: #B51D23; }
-    section.nl-bloc h2 { margin: 0 0 14px; }
-    section.nl-bloc .nl-corps { line-height: 1.65; }
+    /* le texte est posé EN MÊME TEMPS que le fond, pour que les deux ne puissent jamais
+       se désaccorder (carte claire + texte clair = illisible). */
+    section.nl-bloc h2 { margin: 0 0 14px; color: #171717; }
+    section.nl-bloc .nl-corps { line-height: 1.65; color: #44444A; }
+    section.nl-bloc .nl-corps strong, section.nl-bloc .nl-corps b { color: #171717; }
+    section.nl-bloc .nl-corps a { color: #B51D23; }
     section.nl-bloc .nl-corps > ul:last-child, section.nl-bloc .nl-corps > p:last-child { margin-bottom: 0; }
     section.nl-bloc img { margin: 0 0 16px; }
     section.nl-bloc a { font-weight: 600; }
@@ -32,6 +36,10 @@
       section.nl-bloc { background: #17171A; border: 1px solid #2F2F35; box-shadow: none;
         padding: 22px 20px; border-radius: 12px; }
       section.nl-bloc .nl-kick { color: #E5484D; }
+      section.nl-bloc h2 { color: #FFFFFF; }
+      section.nl-bloc .nl-corps { color: #DEDEE2; }
+      section.nl-bloc .nl-corps strong, section.nl-bloc .nl-corps b { color: #FFFFFF; }
+      section.nl-bloc .nl-corps a { color: #FF7A7E; }
     }
   </style>
 </head>
