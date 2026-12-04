@@ -17,6 +17,14 @@
 
 const ARTICLES = [
   {
+    "id": "newsletter-decembre-2026",
+    "titre": "La newsletter de décembre 2026",
+    "rubrique": "Newsletters",
+    "date": "2026-12-01",
+    "resume": "Décembre à la box : bar muscle-up, nouveau cycle et soirée de Noël 🎄",
+    "url": "articles/newsletter-decembre-2026.html"
+  },
+  {
     "id": "challenge-decembre-100-back-squats",
     "titre": "Le défi de décembre : 100 back squats",
     "rubrique": "Challenges",
