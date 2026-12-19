@@ -127,7 +127,8 @@ const ARTICLES = [
     "rubrique": "Challenges",
     "date": "2026-09-13",
     "resume": "5 000 m au rameur ou au ski, en équipe de 2 : test le 9 septembre, re-test la semaine du 28. Tout se joue sur les relais.",
-    "url": "articles/challenge-septembre-row-5000.html"
+    "url": "articles/challenge-septembre-row-5000.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/challenge-septembre-row-5000.jpg"
   },
   {
     "id": "septembre-phase-de-transition",
