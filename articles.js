@@ -91,7 +91,8 @@ const ARTICLES = [
     "rubrique": "Challenges",
     "date": "2026-10-05",
     "resume": "Le Step Up Challenge (AMRAP de box step-ups, 5 minutes de plus chaque semaine) et sept benchmarks dans les WOD, en route vers Chad : 1000 box step-ups for time.",
-    "url": "articles/challenge-octobre-chemin-vers-chad.html"
+    "url": "articles/challenge-octobre-chemin-vers-chad.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/challenge-octobre-chemin-vers-chad.jpg"
   },
   {
     "id": "cycle-octobre-clean-jerk-deadlift",
