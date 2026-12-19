@@ -161,12 +161,12 @@ const ARTICLES = [
     "url": "articles/challenge-aout-bench-press.html"
   },
   {
-    "id": "strivee-mode-demploi",
-    "titre": "Strivee : le mode d'emploi",
+    "id": "app-hygie-mode-demploi",
+    "titre": "L’app Hygie : le mode d’emploi",
     "rubrique": "Tutos appli",
-    "date": "2026-08-03",
-    "resume": "S'inscrire, rejoindre la box, noter tes scores et tes PRs, le calculateur de barre, le Fit Level : le guide en images.",
-    "url": "articles/strivee-mode-demploi.html"
+    "date": "2026-12-19",
+    "resume": "Créer ton accès, noter tes scores, tes records, ton niveau, tes badges et tes programmes : le guide de l’app Hygie.",
+    "url": "articles/app-hygie-mode-demploi.html"
   },
   {
     "id": "des-mains-en-acier-pour-ta-gym",
@@ -189,7 +189,7 @@ const ARTICLES = [
     "titre": "Bien démarrer chez Hygie",
     "rubrique": "Pour démarrer",
     "date": "2026-08-02",
-    "resume": "Nouveau membre ? Réserver sur Resawod, ta première séance, Strivee, le groupe WhatsApp, le guide des cours : tout est là.",
+    "resume": "Nouveau membre ? Réserver sur Resawod, ta première séance, l’app Hygie, le groupe WhatsApp, le guide des cours : tout est là.",
     "url": "articles/bien-demarrer-chez-hygie.html",
     "epingle": true
   },
