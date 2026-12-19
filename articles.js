@@ -190,7 +190,8 @@ const ARTICLES = [
     "rubrique": "Conseils",
     "date": "2026-08-02",
     "resume": "Tractions, toes-to-bar, muscle-ups : c'est souvent le grip qui lâche en premier. Trois exercices simples pour construire une prise solide.",
-    "url": "articles/des-mains-en-acier-pour-ta-gym.html"
+    "url": "articles/des-mains-en-acier-pour-ta-gym.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/des-mains-en-acier-pour-ta-gym.jpg"
   },
   {
     "id": "lexique-crossfit",
