@@ -64,7 +64,8 @@ const ARTICLES = [
     "rubrique": "Conseils",
     "date": "2026-10-22",
     "resume": "Le mouvement qui te coûte le plus de temps décide de ton score. Comment le repérer, construire ton plan de split autour, et progresser en WOD sans plus de cardio.",
-    "url": "articles/separateur-metcon.html"
+    "url": "articles/separateur-metcon.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/separateur-metcon.jpg"
   },
   {
     "id": "crossfit-open-2027",
