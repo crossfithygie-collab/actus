@@ -55,7 +55,8 @@ const ARTICLES = [
     "rubrique": "Conseils",
     "date": "2026-10-25",
     "resume": "Ta FC au repos en dit long sur ta forme, ta fatigue ou un rhume qui arrive. Comment la mesurer, la lire, et ce que ta montre ne sait pas de toi.",
-    "url": "articles/frequence-cardiaque-repos-montre.html"
+    "url": "articles/frequence-cardiaque-repos-montre.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/frequence-cardiaque-repos-montre.jpg"
   },
   {
     "id": "separateur-metcon",
