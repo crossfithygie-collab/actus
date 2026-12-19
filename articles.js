@@ -46,7 +46,8 @@ const ARTICLES = [
     "rubrique": "Conseils",
     "date": "2026-11-08",
     "resume": "Pour gagner en force et en muscle, ce qui compte c'est la tension subie par le muscle. Ce que dit la science, ce qui fait débat, et comment on l'applique.",
-    "url": "articles/tension-mecanique-charge.html"
+    "url": "articles/tension-mecanique-charge.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/tension-mecanique-charge.jpg"
   },
   {
     "id": "frequence-cardiaque-repos-montre",
