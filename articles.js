@@ -166,7 +166,8 @@ const ARTICLES = [
     "rubrique": "Tutos appli",
     "date": "2026-12-19",
     "resume": "Créer ton accès, noter tes scores, tes records, ton niveau, tes badges et tes programmes : le guide de l’app Hygie.",
-    "url": "articles/app-hygie-mode-demploi.html"
+    "url": "articles/app-hygie-mode-demploi.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/app-hygie-mode-demploi.jpg"
   },
   {
     "id": "des-mains-en-acier-pour-ta-gym",
