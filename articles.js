@@ -199,7 +199,8 @@ const ARTICLES = [
     "rubrique": "Pour démarrer",
     "date": "2026-08-02",
     "resume": "AMRAP, EMOM, RX, PR… le petit lexique pour comprendre tout ce qui est écrit au tableau et parler CrossFit comme un pro.",
-    "url": "articles/lexique-crossfit.html"
+    "url": "articles/lexique-crossfit.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/lexique-crossfit.jpg"
   },
   {
     "id": "bien-demarrer-chez-hygie",
