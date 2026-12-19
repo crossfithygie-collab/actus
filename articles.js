@@ -82,7 +82,8 @@ const ARTICLES = [
     "rubrique": "Prog & cycles",
     "date": "2026-10-14",
     "resume": "Du 21 octobre au 25 novembre, le créneau skill du mercredi 17h30 passe sur la corde à sauter : trois niveaux de progression, du premier double under à l'enchaînement sous le souffle.",
-    "url": "articles/cycle-double-under.html"
+    "url": "articles/cycle-double-under.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/cycle-double-under.jpg"
   },
   {
     "id": "challenge-octobre-chemin-vers-chad",
