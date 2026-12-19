@@ -118,7 +118,8 @@ const ARTICLES = [
     "rubrique": "Conseils",
     "date": "2026-09-13",
     "resume": "Mal aux tibias ou aux genoux en courant ? Ce que disent les études sur le rôle du pied, ce que valent les semelles, et une routine de 15 minutes, 3 fois par semaine.",
-    "url": "articles/pieds-solides-courir-sans-blessure.html"
+    "url": "articles/pieds-solides-courir-sans-blessure.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/pieds-solides-courir-sans-blessure.jpg"
   },
   {
     "id": "challenge-septembre-row-5000",
