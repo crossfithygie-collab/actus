@@ -145,7 +145,8 @@ const ARTICLES = [
     "rubrique": "Prog & cycles",
     "date": "2026-08-24",
     "resume": "Notre cours Hybrid devient le cours Hyrox : 24 h d'avance et un tarif partenaire sur les inscriptions aux courses, programmation officielle, coachs formés, simulations et PFT à la box.",
-    "url": "articles/hygie-training-club-hyrox.html"
+    "url": "articles/hygie-training-club-hyrox.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/hygie-training-club-hyrox.jpg"
   },
   {
     "id": "7-programmes-skills",
