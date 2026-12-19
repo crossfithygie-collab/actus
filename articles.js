@@ -100,7 +100,8 @@ const ARTICLES = [
     "rubrique": "Prog & cycles",
     "date": "2026-10-05",
     "resume": "Depuis le 5 octobre, un nouveau cycle Mayhem de huit semaines : power clean and jerk et deadlift, de 3 x 12 à 3 x 6, puis la même progression plus lourde.",
-    "url": "articles/cycle-octobre-clean-jerk-deadlift.html"
+    "url": "articles/cycle-octobre-clean-jerk-deadlift.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/cycle-octobre-clean-jerk-deadlift.jpg"
   },
   {
     "id": "cycle-montee-de-corde",
