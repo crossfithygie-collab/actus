@@ -154,7 +154,8 @@ const ARTICLES = [
     "rubrique": "Conseils",
     "date": "2026-08-07",
     "resume": "Muscle up, chest to bar, HSPU, double under… 3 séances par semaine pendant tes créneaux Free pour débloquer le mouvement qui te résiste.",
-    "url": "articles/7-programmes-skills.html"
+    "url": "articles/7-programmes-skills.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/7-programmes-skills.jpg"
   },
   {
     "id": "cycle-aout-force",
