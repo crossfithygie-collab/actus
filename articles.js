@@ -109,7 +109,8 @@ const ARTICLES = [
     "rubrique": "Prog & cycles",
     "date": "2026-09-21",
     "resume": "Les mercredis de 17h30 à 18h30, du 16 septembre au 14 octobre : le cycle skill du moment, c'est la montée de corde, avec trois niveaux de progression et une version adaptée pour chacun.",
-    "url": "articles/cycle-montee-de-corde.html"
+    "url": "articles/cycle-montee-de-corde.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/cycle-montee-de-corde.jpg"
   },
   {
     "id": "pieds-solides-courir-sans-blessure",
