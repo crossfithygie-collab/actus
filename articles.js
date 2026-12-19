@@ -136,7 +136,8 @@ const ARTICLES = [
     "rubrique": "Prog & cycles",
     "date": "2026-09-13",
     "resume": "Retests faits : jusqu'à fin septembre, un squat lourd et un complexe à la barre chaque semaine pour garder ta force, avant le nouveau cycle de la semaine du 5 octobre.",
-    "url": "articles/septembre-phase-de-transition.html"
+    "url": "articles/septembre-phase-de-transition.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/septembre-phase-de-transition.jpg"
   },
   {
     "id": "hygie-training-club-hyrox",
