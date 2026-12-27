@@ -17,6 +17,15 @@
 
 const ARTICLES = [
   {
+    "id": "courir-sans-blessure-routine",
+    "titre": "Courir sans te blesser : 20 minutes, deux fois par semaine",
+    "rubrique": "Conseils",
+    "date": "2026-12-27",
+    "resume": "Tendon d’Achille, tibias, lombaires : ce que disent vraiment les études, le piège du kilométrage, et la routine Prévention course à activer dans l’app.",
+    "url": "articles/courir-sans-blessure-routine.html",
+    "image": "https://www.crossfit-hygie.fr/blog/assets/img/courir-sans-blessure-routine.jpg"
+  },
+  {
     "id": "newsletter-decembre-2026",
     "titre": "La newsletter de décembre 2026",
     "rubrique": "Newsletters",
