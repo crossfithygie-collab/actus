@@ -17,6 +17,14 @@
 
 const ARTICLES = [
   {
+    "id": "newsletter-janvier-2027",
+    "titre": "La newsletter de janvier 2027",
+    "rubrique": "Newsletters",
+    "date": "2026-12-31",
+    "resume": "Bonnes fêtes ! Nouveau planning, cycle de force, vendredis Open, WOD marquants et défi squat snatch : tout ce qui t’attend en janvier.",
+    "url": "articles/newsletter-janvier-2027.html"
+  },
+  {
     "id": "courir-sans-blessure-routine",
     "titre": "Courir sans te blesser : 20 minutes, deux fois par semaine",
     "rubrique": "Conseils",
